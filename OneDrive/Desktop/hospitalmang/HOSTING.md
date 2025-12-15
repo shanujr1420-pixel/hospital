@@ -17,4 +17,4 @@ git push -u origin master
 
 4. Wait a minute for Pages to build. Your site will be available at `https://<your-username>.github.io/<repo-name>/`.
 
-Optional: If you want, I can create a GitHub Actions workflow to publish automatically to the `gh-pages` branch instead (push-to-gh-pages). Reply `auto-deploy` if you'd like that.
+A GitHub Actions workflow has been added at `.github/workflows/gh-pages.yml` that will automatically deploy the `docs/` folder to the `gh-pages` branch on push to `master` or `main`, and can also be triggered manually from the Actions tab. No additional secrets are required (it uses the built-in `GITHUB_TOKEN`).
